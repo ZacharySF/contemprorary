@@ -48,7 +48,7 @@ So this one deals you in. There's a coach beside the table and a 53-lesson cours
 
 **You play a hand.** Blinds come out of the stacks, bets go into the pot, and the chips move as you'd expect. You see your cards and the bots see theirs. No bot ever gets to look at someone else's.
 
-**The coach does the sums with you.** *Pot odds* explains what a call costs and which pots you can actually win. *Equity* shows how wins and split pots become an estimate. *Last decision* remembers what you did and what it thought at that moment. If it hadn't finished thinking, the move isn't graded.
+**The coach does the sums with you.** _Pot odds_ explains what a call costs and which pots you can actually win. _Equity_ shows how wins and split pots become an estimate. _Last decision_ remembers what you did and what it thought at that moment. If it hadn't finished thinking, the move isn't graded.
 
 **The course explains the rest.** It has 53 lessons in chapters 0 to 25, from the rules of the game through combinations, outs, conditional probability and expected value to ranges, inference and game theory. [Lesson 12.2](https://zacharysf.github.io/contemprorary/#/learn/12-2) is about the picture at the top, the price of a call: what you can win, what it costs you, and why you subtract the call only once. The 35% in that picture counts both cards to come, so it only fits when nobody bets again.
 
@@ -141,15 +141,15 @@ Practice commits a SHA-256 hash before dealing and reveals the seed afterward. S
 <details>
 <summary><b>Read more</b></summary>
 
-| About | Where |
-| --- | --- |
-| Every lesson and what it teaches | [Curriculum](docs/CURRICULUM.md) |
-| What was tested, and what wasn't | [Math and test audit](docs/MATH_AUDIT.md) |
-| How it's put together | [Architecture](docs/ARCHITECTURE.md) |
-| What's done and what's left | [Roadmap](docs/ROADMAP.md) |
-| Speed, with dates and hardware | [Benchmarks](docs/BENCHMARKS.md) |
+| About                              | Where                                             |
+| ---------------------------------- | ------------------------------------------------- |
+| Every lesson and what it teaches   | [Curriculum](docs/CURRICULUM.md)                  |
+| What was tested, and what wasn't   | [Math and test audit](docs/MATH_AUDIT.md)         |
+| How it's put together              | [Architecture](docs/ARCHITECTURE.md)              |
+| What's done and what's left        | [Roadmap](docs/ROADMAP.md)                        |
+| Speed, with dates and hardware     | [Benchmarks](docs/BENCHMARKS.md)                  |
 | More desktop and phone screenshots | [Screenshots](docs/screenshots/release/README.md) |
-| Working on it with an agent | [Working agreement](AGENTS.md) |
+| Working on it with an agent        | [Working agreement](AGENTS.md)                    |
 
 </details>
 
