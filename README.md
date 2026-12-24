@@ -1,54 +1,89 @@
-# contemporary
+<!-- The banner and button are drawn by art/ in github.com/ZacharySF/ZacharySF. -->
+<p align="center">
+  <picture><source media="(max-width: 600px)" srcset="docs/assets/banner-phone.svg"><img src="docs/assets/banner.svg" width="100%" alt="contemporary: play the hand, then see the math. You hold the ace and king of spades, and the flop brings the queen and seven of spades and a two of diamonds: a flush draw. Below, a dithered teal curve is the price of a call, how often you have to win, rising from 25% for a half-pot bet to 33% for the pot and 40% for twice the pot. A dashed line marks your draw, which gets there by the river 35% of the time, crossing the curve just past a pot-sized bet."></picture>
+</p>
 
-A little poker room for learning probability. Play a hand, work out the price of a call, then see where the numbers came from. Cool glass, airport-lounge artwork, and a table full of stars. The math gets room to breathe.
+<p align="center">
+  A little poker room for learning probability.<br>
+  Play a hand, work out what a call should cost, then see where the number came from.<br>
+  It runs in your browser, with no account and no real money.
+</p>
 
-[Open the poker room](https://zacharysf.github.io/contemprorary/) · [Browse the course](https://zacharysf.github.io/contemprorary/#/learn)
+<p align="center">
+  <a href="https://zacharysf.github.io/contemprorary/"><b>Open it</b></a> ·
+  <a href="https://zacharysf.github.io/contemprorary/#/learn">The course</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#good-to-know">Good to know</a> ·
+  <a href="#run-it">Run it</a> ·
+  <a href="#how-its-checked">How it's checked</a> ·
+  <a href="#reference">Reference</a>
+</p>
 
-![The play lobby, with the original lounge photo and transparent line art](docs/screenshots/release/home-1440.png)
+## What it is
 
-## Take a seat
+Probability is usually taught with coins and urns, and nobody has ever cared about an urn. A poker hand asks the same questions with something riding on the answer: what are the chances, what is that worth, and is this a good price?
 
-Choose heads-up or six-max. Blinds come out of the stacks, bets go into the pot, and the chip piles update beside each player's cards. You see your cards; the bots see theirs. Nobody's decision model gets another player's hidden hand.
+So this one deals you in. There's a coach beside the table and a 53-lesson course behind it, and **whenever the coach gives you a number, it shows how it got there**:
 
-The coach sits beside practice play on a wide screen. On a phone, open it when you want help. Pot odds explains the call cost and each pot you can actually win. Equity shows how wins and split pots become an estimate. Last decision keeps the action, street, and estimate from the moment you acted. If analysis hadn't finished, the move stays ungraded.
+<img src="docs/screenshots/readme/practice.webp" width="100%" alt="A practice hand on a starry navy table: you hold the two and ten of hearts before the flop, the bot across from you has its cards face down, and Fold and Call 5 wait below. Beside the table the coach shows 34.68% equity and works out the pot odds in three steps: 15 chips in the pot, plus the 5 you'd call, so you need 25%.">
 
-Press F while playing to enter or leave fullscreen. Escape also exits. The hand keeps running, the stars stay inside the table, and typing into an input won't trigger the shortcut.
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/screenshots/readme/lobby.webp" width="100%" alt="The lobby: the word play in wide thin type, buttons for a practice seat, the six-player table and the tournament, and the lounge artwork behind them."><br><b>Take a seat.</b> One opponent or five, or a six-player tournament with rising blinds.</td>
+    <td width="50%" valign="top"><img src="docs/screenshots/readme/course.webp" width="100%" alt="The course contents: chapters from Probability from one deck to Preflop matchups down the side, with chapter 1 open."><br><b>Start from fractions.</b> The course builds up to expected value, ranges and game theory.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/screenshots/readme/lesson.webp" width="100%" alt="A step in lesson 12.2: with 150 in the pot, 50 to call, a rake of 4 and a one-in-four share, the expected value is worked out line by line to minus 1 chip."><br><b>One step at a time.</b> Definitions come before symbols, and you get to think before you see the answer.</td>
+    <td width="50%" valign="top"><img src="docs/screenshots/readme/tools.webp" width="100%" alt="The equity tool after 100,000 simulated boards: a pair of aces against a pair of kings wins 82.25% of the time, ties 0.54% and loses 17.21%."><br><b>Try your own hand.</b> Change a range, count every way it can end, or simulate it and compare.</td>
+  </tr>
+</table>
 
-![Practice play with the coach beside the table](docs/screenshots/release/practice-1440.png)
+<p>
+  <a href="https://zacharysf.github.io/contemprorary/"><picture><source media="(max-width: 600px)" srcset="docs/assets/open-phone.svg"><img src="docs/assets/open.svg" width="512" alt="Open the poker room, in your browser, no account"></picture></a>
+</p>
 
-## Follow the numbers
+<br>
 
-The course has 53 lessons across chapters 0–25. It starts with the rules and fractions, then builds toward combinations, outs, conditional probability, expected value, ranges, inference, and game theory. Definitions come before notation. Worked examples take one step at a time, and reading checks let you think before opening the answer.
+## How it works
 
-Lesson 12.2 goes through pot odds in detail: why side pots exist, who can win each one, what an expected award means, and why you subtract the new call once to get net value. It also separates chip value from tournament prize value.
+**You play a hand.** Blinds come out of the stacks, bets go into the pot, and the chips move as you'd expect. You see your cards and the bots see theirs. No bot ever gets to look at someone else's.
 
-Drills give you short practice sets. Tools let you change a range, enumerate a runout, compare a simulation with an exact answer, or explore bankrolls, ICM, and Kelly. Progress keeps completed hands and learning results on your device.
+**The coach does the sums with you.** *Pot odds* explains what a call costs and which pots you can actually win. *Equity* shows how wins and split pots become an estimate. *Last decision* remembers what you did and what it thought at that moment. If it hadn't finished thinking, the move isn't graded.
 
-![The numbered course index](docs/screenshots/release/course-1440.png)
+**The course explains the rest.** It has 53 lessons in chapters 0 to 25, from the rules of the game through combinations, outs, conditional probability and expected value to ranges, inference and game theory. [Lesson 12.2](https://zacharysf.github.io/contemprorary/#/learn/12-2) is about the picture at the top, the price of a call: what you can win, what it costs you, and why you subtract the call only once. The 35% in that picture counts both cards to come, so it only fits when nobody bets again.
 
-[Full curriculum](docs/CURRICULUM.md) · [Math and test audit](docs/MATH_AUDIT.md) · [More desktop and phone screenshots](docs/screenshots/release/README.md)
+**Drills and tools are for practice.** Short sets of questions, and tools for equity, runouts, bankrolls, tournament value and Kelly bets.
 
-## A few things to know
+Press **F** for fullscreen. Click the lounge photo to change the colours, or make clubs green and diamonds blue.
 
-- Bots choose the highest estimated chip return among the legal actions they sample. Their ranges and calling behavior are assumptions. This is not a solved GTO opponent, and sampling can pick the wrong move.
-- The coach uses your visible information and estimated opponent ranges. Direct-odds comparisons don't predict every later bet or re-raise. Small differences can be sampling noise.
-- Tournament mode is a six-player freezeout with 2,000 chips each, a 30-second decision clock, rising blinds, and no coach. Its house rules appear before entry. It's a local single-table exercise, not a simulation of every live tournament procedure.
-- Leaving or reloading abandons an active practice hand and forfeits a tournament. Completed practice histories and learning progress persist; unfinished hands and quizzes don't resume.
-- Cards remain hidden during live decisions. Contested showdowns reveal the relevant hands. After a hand, an explicit study option can reveal hidden hands; that information never feeds back into bot decisions.
-- Everything runs in your browser. There's no account, multiplayer server, or real-money betting.
+<br>
 
-Click the lounge photo to change the display. Violet, Blue, Grey, Dark, Darker, Green, Purple, Amber, and Ocean are available, along with Surprise me. Four-color mode makes clubs green and diamonds blue; the preview shows the change immediately. Done, Escape, or a click outside closes the menu. Reduced-motion settings stop the parallax and drifting stars.
+## Good to know
 
-## Run it locally
+- The bots aren't perfect. They try a few moves, guess what you might hold, and pick whichever looks like it wins the most chips. Sometimes that's the wrong move.
+- The coach guesses too. It knows your cards and the shared ones, guesses at everyone else's, and can't tell what gets bet later. A small difference may just be luck.
+- A tournament is one table of six, 2,000 chips each, 30 seconds a move, rising blinds and no coach. You're out when your chips are. You see the house rules before you start.
+- If you leave or reload mid-hand, that hand is gone, and so is a tournament or a quiz. Finished hands and your place in the course are saved.
+- You only see other people's cards at a showdown. After a hand you can turn the rest face up to study, and the bots never learn from it.
+- It's you against bots. There's nobody else at the table, and no real money.
 
-Use Node 24. From this directory:
+<br>
+
+## Run it
+
+Use Node 24.
 
 ```sh
+git clone https://github.com/ZacharySF/contemprorary.git
+cd contemprorary
 npm ci
 npm run dev
 ```
 
-Open the URL Vite prints. The app uses hash routes so it also works on GitHub Pages:
+Open the address Vite prints.
+
+<details>
+<summary><b>Where each page is</b></summary>
 
 | Section         | Route               |
 | --------------- | ------------------- |
@@ -60,9 +95,18 @@ Open the URL Vite prints. The app uses hash routes so it also works on GitHub Pa
 | Tools           | `#/lab`             |
 | Progress        | `#/stats`           |
 
-It's Svelte 5, TypeScript, and Vite. Lessons are Svelte Markdown compiled with mdsvex. Poker calculations live in a pure TypeScript engine; workers keep the heavier experiments off the UI thread. There's no React runtime or JSX source.
+</details>
 
-## Check it
+<br>
+
+## How it's checked
+
+The slow verifier counted all **133,784,560** seven-card combinations, and compared another million seeded hands with an independent evaluator. The regular tests go through all 2,598,960 five-card hands every time.
+
+On September 30, 2026 the audit passed 119 unit tests and 82 browser checks on desktop and phone layouts, with 99.22% of the engine's statements covered. Those are checks on the arithmetic. How the bots play is still a guess. The [audit](docs/MATH_AUDIT.md) matches the course to its tests and lists the limits.
+
+<details>
+<summary><b>Run the checks</b></summary>
 
 ```sh
 npm run coverage
@@ -75,24 +119,47 @@ node scripts/contrast-check.mjs
 npm run verify:7card
 ```
 
-The September 30, 2026 audit passed 119 unit tests and 82 Chromium browser checks across desktop and phone layouts. Engine coverage was 99.22% statements, 98.47% branches, 100% functions, and 99.34% lines. Typecheck, lint, build, and contrast checks passed too.
-
-The slow verifier counted all 133,784,560 seven-card combinations and compared another million seeded hands with the independent reference evaluator. The regular suite also exhausts all 2,598,960 five-card hands. These are checks of the implemented calculations, not a claim that all poker strategy has been solved. The [audit](docs/MATH_AUDIT.md) maps the course to its tests and records the limits.
-
 Pushes to main run GitHub Actions checks and deploy Pages after they pass. CI runs coverage and browser tests; the slower seven-card verifier is a separate local command. [Recorded benchmarks](docs/BENCHMARKS.md) include their dates and hardware; they were not rerun for this documentation update.
 
-## Under the hood
+</details>
+
+<br>
+
+## Reference
+
+Svelte 5, TypeScript and Vite. The lessons are Markdown with Svelte in it, the poker math is plain TypeScript with no page attached, and the heavy experiments run in workers, away from the page.
+
+<details>
+<summary><b>Shuffles you can repeat</b></summary>
 
 The seeded `xoshiro128**` generator makes experiments reproducible. Bounded draws use rejection sampling; deals use Fisher–Yates without replacement. New seeds come from browser crypto outside the engine. This is reproducible randomness, not a cryptographic game server.
 
 Practice commits a SHA-256 hash before dealing and reveals the seed afterward. Saved hands include actions for replay. Analysis uses separate derived seeds. This helps inspect a local hand; it isn't protection against someone controlling their own browser.
 
-[Architecture](docs/ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md) · [Working agreement](AGENTS.md)
+</details>
 
-## Credits
+<details>
+<summary><b>Read more</b></summary>
+
+| About | Where |
+| --- | --- |
+| Every lesson and what it teaches | [Curriculum](docs/CURRICULUM.md) |
+| What was tested, and what wasn't | [Math and test audit](docs/MATH_AUDIT.md) |
+| How it's put together | [Architecture](docs/ARCHITECTURE.md) |
+| What's done and what's left | [Roadmap](docs/ROADMAP.md) |
+| Speed, with dates and hardware | [Benchmarks](docs/BENCHMARKS.md) |
+| More desktop and phone screenshots | [Screenshots](docs/screenshots/release/README.md) |
+| Working on it with an agent | [Working agreement](AGENTS.md) |
+
+</details>
+
+<details>
+<summary><b>Credits</b></summary>
 
 Code is [MIT licensed](LICENSE), copyright Zachary Finley-Stubbs. Playing cards are adapted from Byron Knoll's public-domain Vector Playing Cards; see the [card credits](public/cards/LICENSE.md). Fonts are self-hosted, with license files alongside the assets.
 
 The lounge collage and character drawing were supplied as visual references. Their original artists weren't identified; they are not claimed as project-original or public-domain artwork. [Artwork notes](public/art/lounge/README.md).
 
 The displayed name is contemporary. The GitHub repository and Pages URL keep the spelling `contemprorary`.
+
+</details>
